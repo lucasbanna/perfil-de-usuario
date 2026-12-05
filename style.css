@@ -1,0 +1,38 @@
+:root {
+  --fundo: #0f172a;
+  --cartao: #1e293b;
+  --texto: #e2e8f0;
+  --destaque: #38bdf8;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+header, section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header { text-align: center; padding-top: 56px; }
+header h1 { margin-bottom: 4px; color: var(--destaque); }
+
+section {
+  background: var(--cartao);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+h2 { color: var(--destaque); margin-top: 0; }
+
+ul.tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+ul.tags li { background: var(--fundo); padding: 4px 12px; border-radius: 999px; }
+
+footer { text-align: center; padding: 24px; font-size: 0.9rem; opacity: 0.7; }
